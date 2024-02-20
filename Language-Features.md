@@ -32,6 +32,11 @@ You can use the following characters to perform calculations: `+`, `-`, `*`, `/`
 1 * 5; // 5
 7 / 7; // 1
 ```
+You can use parentheses to alter the default order of operations and ensure that a specific set of operations is evaluated with higher priority.
+```
+8 * 5 + 4; // 44
+8 * (5 + 4); // 72
+```
 Operations can be performed on variables and stored inside of them.
 ```
 ethan x = 5;
