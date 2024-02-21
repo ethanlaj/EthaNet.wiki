@@ -257,7 +257,7 @@ ethan secondColor = colors[1]; // Accesses the second element, "green"
 ```
 numbers[2] = 10; // Changes the third element from 3 to 10
 ```
-Array Length
+- The length of an array can be determined by accessing its `length` property.
 ```
 ethan lengthOfNumbers = numbers.length; // The length of the numbers array
 ```
