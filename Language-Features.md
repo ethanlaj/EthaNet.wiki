@@ -24,6 +24,16 @@ To comment something in the code, use a double forward-slash at the beginning of
 // This is a comment
 ```
 
+### Booleans
+In many programming languages, boolean values are represented by 1 and 0, where 1 stands for true and 0 stands for false. For EthaNet, this convention is slightly adapted: 1 signifies `yes`, and 0 denotes `no`.
+```
+if (yes) {
+  // Do something
+} else if (no) {
+  // Do something else
+}
+```
+
 ### Math Operators
 You can use the following characters to perform calculations: `+`, `-`, `*`, `/`
 ```
@@ -61,6 +71,33 @@ x-+; // 10
 
 ### Equality Operators
 The equality operators include `==`, `!=`, `<`, `<=`, `>`, `>=`
+Equal or not equal:
+```
+ethan x = 10;
+ethan y = 10;
+ethan z = 12;
+
+x == 10; // yes
+x == y;  // yes
+x == z;  // no
+x != 10; // no
+x != z;  // yes
+```
+Less than, greater than:
+```
+ethan x = 10;
+ethan y = 10;
+ethan z = 12;
+
+x > 9;   // yes
+x < 9;   // no
+x > y;   // no
+x < y;   // no
+x >= y;  // yes
+x <= y;  // yes
+x > z;   // no
+x < z;   // yes
+```
 
 ### Logical Operators
 The logical operators include `&&`, `||`, `!`
