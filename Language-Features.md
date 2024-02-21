@@ -165,3 +165,22 @@ while (x > 0) {
   x--;
 }
 ```
+
+- Break: Exits the loop immediately, moving control to the statement following the loop block.
+```
+for (ethan i = 0; i < 10; i++) {
+  if (i == 5) {
+    break; // Exits the loop when i is 5
+  }
+  // Other operations
+}
+```
+- Continue: Skips the remaining code in the current iteration and proceeds with the next iteration of the loop.
+```
+for (ethan i = 0; i < 10; i++) {
+  if (i == 5) {
+    continue; // Skips the current iteration when i is 5
+  }
+  // Operations to execute if i is not 5
+}
+```
