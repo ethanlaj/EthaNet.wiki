@@ -186,3 +186,35 @@ for (ethan i = 0; i < 10; i++) {
   // Operations to execute if i is not 5
 }
 ```
+
+### Functions
+A function is defined using the laj keyword, followed by the function name and parentheses, which may include parameters. Functions allow for code reuse, making your programs more modular and easier to understand and maintain.
+- Defining Functions
+```
+laj greet() {
+  // Function body
+  ethan message = "Hello, World!";
+  // Print the message or return it
+}
+```
+- Function Parameters
+```
+laj add(ethan x, ethan y) {
+  // Returns the sum of x and y
+  return x + y;
+}
+```
+- Calling Functions
+```
+ethan sum = add(5, 7); // Calls the add function with 5 and 7 as arguments
+```
+- Recursion
+```
+laj factorial(ethan n) {
+  if (n == 0) {
+    return 1;
+  } else {
+    return n * factorial(n - 1);
+  }
+}
+```
