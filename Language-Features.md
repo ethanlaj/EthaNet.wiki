@@ -1,3 +1,5 @@
+### General Syntax
+
 ### Defining Variables
 To define a variable, you can use the keyword `ethan` followed by the identifier, an equal sign, and the value.
 ```
@@ -71,7 +73,7 @@ x-+; // 10
 
 ### Equality Operators
 The equality operators include `==`, `!=`, `<`, `<=`, `>`, `>=`
-Equal or not equal:
+- Equal or not equal:
 ```
 ethan x = 10;
 ethan y = 10;
@@ -83,7 +85,7 @@ x == z;  // no
 x != 10; // no
 x != z;  // yes
 ```
-Less than, greater than:
+- Less than, greater than:
 ```
 ethan x = 10;
 ethan y = 10;
@@ -101,3 +103,44 @@ x < z;   // yes
 
 ### Logical Operators
 The logical operators include `&&`, `||`, `!`
+- And (&&)
+```
+ethan x = 3;
+ethan y = 4;
+
+x == 3 && y == 4; // yes
+x == 3 && y == 3; // no
+x == 4 && y == 4; // no
+```
+- Or (||)
+```
+ethan x = 3;
+ethan y = 4;
+
+x == 3 || y == 4; // yes
+x == 3 || y == 3; // yes
+x == 4 || y == 4; // yes
+x == 4 || y == 3; // no
+```
+- Not (!)
+```
+ethan x = no;
+ethan y = !x; // y is yes
+ethan z = !y; // z is no
+```
+
+### Conditionals
+- These include `if`, `else if` and `else` statements.
+```
+ethan x = 10;
+ethan y = 11;
+ethan z = 12;
+
+if (x == y) {
+  // do something
+} else if (x == z) {
+  // do something else
+} else {
+  // do something else
+}
+```
