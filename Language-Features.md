@@ -24,7 +24,7 @@ To comment something in the code, use a double forward-slash at the beginning of
 // This is a comment
 ```
 
-### Math Operations
+### Math Operators
 You can use the following characters to perform calculations: `+`, `-`, `*`, `/`
 ```
 1 + 2; // 3
@@ -58,3 +58,9 @@ ethan x = 10;
 x+-; // 10
 x-+; // 10
 ```
+
+### Equality Operators
+The equality operators include `==`, `!=`, `<`, `<=`, `>`, `>=`
+
+### Logical Operators
+The logical operators include `&&`, `||`, `!`
