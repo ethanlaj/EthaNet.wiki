@@ -38,6 +38,27 @@ if (yes) {
 }
 ```
 
+### Handling `null` and `undefined`
+- The `null` value indicates the absence of a value or a "nothing" value. It is used to represent a deliberate non-value and is assigned by the programmer to signify that a variable intentionally does not point to any object or value.
+```
+ethan noValue = null;
+```
+- `undefined`, on the other hand, signifies that a variable has been declared but has not yet been assigned a value. If you declare a variable without initializing it, its value is undefined.
+```
+ethan uninitialized;
+// At this point, uninitialized is undefined
+```
+Comparing `null` and `undefined`
+```
+if (variable == null) {
+  // variable is explicitly null
+}
+
+if (variable == undefined) {
+  // variable is undefined
+}
+```
+
 ### Math Operators
 You can use the following characters to perform calculations: `+`, `-`, `*`, `/`
 ```
