@@ -144,3 +144,24 @@ if (x == y) {
   // do something else
 }
 ```
+
+### Loops
+Loops allow you to execute a block of code multiple times, which is useful for tasks that require repetition. EthaNet supports two primary types of loops: for loops and while loops.
+
+- For Loops
+The `for` loop is used to iterate over a sequence of numbers or elements within a range. It is defined with a starting point, a condition for continuing the loop, and an increment/decrement expression.
+```
+for (ethan i = 0; i < 5; i++) {
+  // Code to execute during each iteration
+}
+```
+
+- While Loops
+The while loop continues to execute a block of code as long as the specified condition remains true.
+```
+ethan x = 5;
+while (x > 0) {
+  // Code to execute as long as x is greater than 0
+  x--;
+}
+```
