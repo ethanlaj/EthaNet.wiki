@@ -239,3 +239,34 @@ laj factorial(ethan n) {
   }
 }
 ```
+
+### Arrays
+Arrays are a way to store multiple values in a single variable. They are useful for keeping a collection of related data together, where each item in the array can be accessed by its index. Arrays are ordered, meaning each element has a numerical position in the list.
+- To define an array in EthaNet, you simply declare a variable and assign it a list of values enclosed in square brackets []. Each element in the array can be of any type, including numbers, strings, or even other arrays.
+```
+ethan numbers = [1, 2, 3, 4, 5];
+ethan colors = ["red", "green", "blue"];
+ethan mixed = [1, "two", 3.14, "four"];
+```
+- You can access an element of an array by referring to its index. Arrays in EthaNet, like in most programming languages, are zero-indexed, which means the first element's index is 0.
+```
+ethan firstNumber = numbers[0]; // Accesses the first element, 1
+ethan secondColor = colors[1]; // Accesses the second element, "green"
+```
+- Modifying an element in an array is straightforward. You simply use the index to access the element and assign it a new value.
+```
+numbers[2] = 10; // Changes the third element from 3 to 10
+```
+Array Length
+```
+ethan lengthOfNumbers = numbers.length; // The length of the numbers array
+```
+- Looping through arrays can be done using for loops or while loops. A common pattern is to use a for loop to iterate over each element by index.
+```
+for (ethan i = 0; i < colors.length; i++) {
+  // Access each element as colors[i]
+}
+```
+
+
+
