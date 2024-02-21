@@ -1,4 +1,6 @@
 ### General Syntax
+- Braces `{` and `}` are used to group multiple statements into a single code block. This is common in conditional statements, loops, and function definitions, where a specific action or series of actions need to be executed together. The opening brace `{` indicates the start of a block, and the closing brace `}` signifies its end.
+- Semicolons `;` are used to mark the end of a statement. This allows the interpreter to understand where one statement ends and the next begins, which is crucial for correctly parsing and executing the code. All statements require a terminating semicolon.
 
 ### Defining Variables
 To define a variable, you can use the keyword `ethan` followed by the identifier, an equal sign, and the value.
