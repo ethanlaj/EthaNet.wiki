@@ -31,6 +31,7 @@
 - SUBTRACT - `-`
 - MULT - `*`
 - DIV - `/`
+- MOD - `%`
 - INCREMENT - `++`
 - DECREMENT - `--`
 
