@@ -67,6 +67,11 @@ You can use the following characters to perform calculations: `+`, `-`, `*`, `/`
 1 * 5; // 5
 7 / 7; // 1
 ```
+There is also a modulus operator `%` to get the remainder of dividing a number by another:
+```
+7 % 7; // 0
+9 % 7; // 2
+```
 You can use parentheses to alter the default order of operations and ensure that a specific set of operations is evaluated with higher priority.
 ```
 8 * 5 + 4; // 44
