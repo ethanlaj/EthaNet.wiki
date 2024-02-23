@@ -220,7 +220,7 @@ laj greet() {
 ```
 - Function Parameters
 ```
-laj add(ethan x, ethan y) {
+laj add(x, y) {
   // Returns the sum of x and y
   return x + y;
 }
@@ -231,7 +231,7 @@ ethan sum = add(5, 7); // Calls the add function with 5 and 7 as arguments
 ```
 - Recursion
 ```
-laj factorial(ethan n) {
+laj factorial(n) {
   if (n == 0) {
     return 1;
   } else {
