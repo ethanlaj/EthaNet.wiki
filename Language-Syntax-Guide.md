@@ -83,6 +83,7 @@ Function calls are made using the function's name followed by parentheses, optio
 Arrays are defined like this:
 ```
 laj arr = [1, 2, 3, 4, 5];
+laj arr = ["str", 1, [1, 2], "lol", 2];
 ```
 
 And elements can be accessed like this:
