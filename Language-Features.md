@@ -262,13 +262,13 @@ ethan secondColor = colors[1]; // Accesses the second element, "green"
 ```
 numbers[2] = 10; // Changes the third element from 3 to 10
 ```
-- The length of an array can be determined by accessing its `length` property.
+- The length of an array can be determined by using the `length` function.
 ```
-ethan lengthOfNumbers = numbers.length; // The length of the numbers array
+ethan lengthOfNumbers = length(numbers); // The length of the numbers array
 ```
 - Looping through arrays can be done using for loops or while loops. A common pattern is to use a for loop to iterate over each element by index.
 ```
-for (ethan i = 0; i < colors.length; i++) {
+for (ethan i = 0; i < length(colors); i++) {
   // Access each element as colors[i]
 }
 ```
