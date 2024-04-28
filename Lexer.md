@@ -1,3 +1,5 @@
+The lexer used for this language is jison, which is also used for the parser. The lexer will take in code and convert it into a list of tokens. See the list of possible tokens below: 
+
 ### General Syntax
 - STRING_LITERAL - "string" or 'string'
 - VAR - `ethan`
@@ -28,16 +30,22 @@
 
 ### Math Operators
 - ADD - `+`
+- ADDASSIGN - `+=`
 - SUBTRACT - `-`
+- SUBTRACTASSIGN - `-=`
 - MULT - `*`
+- MULTASSIGN - `*=`
 - DIV - `/`
+- DIVASSIGN - `/='
 - MOD - `%`
+- MODASSIGN - `%=`
 - INCREMENT - `++`
 - DECREMENT - `--`
 
-### Equality Operators
+### Comparison Operators
 - EQUAL - `==`
 - NOTEQUAL - `!=`
+- APPROXEQUAL - '~='
 - LESSTHAN - `<`
 - LESSTHANEQUAL - `<=`
 - GREATERTHAN - `>`
