@@ -1,9 +1,11 @@
 The parser generator used for this language is jison, which is also used for the lexer. The parser will take in the tokens and convert it into an abstract syntax tree to be used by the interpreter. See the grammar below.
 
 ```
-<program> ::= <statement_list> | <statement_list> EOF
+<program> ::= <statement_list> 
+            | <statement_list> EOF
 
-<statement_list> ::= <statement | <statement_list> <statement>
+<statement_list> ::= <statement> 
+                   | <statement_list> <statement>
 
 <statement> ::= <variable_declaration>
               | <assignment_statement>
@@ -17,9 +19,11 @@ The parser generator used for this language is jison, which is also used for the
               | <continue_statement>
               | <break_statement>
 
-<array_elements> ::= <expression_list> | /* empty */
+<array_elements> ::= <expression_list> 
+                   | ε
 
-<expression_list> ::= <expression> | <expression_list> COMMA <expression>
+<expression_list> ::= <expression>
+                    | <expression_list> COMMA <expression>
 
 <continue_statement> ::= CONTINUE SEMI
 
@@ -48,16 +52,19 @@ The parser generator used for this language is jison, which is also used for the
 <for_loop> ::= FOR LPAREN <expression_statement> <expression_statement> <for_loop_update> RPAREN <block>
              | FOR LPAREN <variable_declaration> <expression_statement> <for_loop_update> RPAREN <block>
 
-<for_loop_update> ::= <expression> | <operator_assign_expression>
+<for_loop_update> ::= <expression> 
+                    | <operator_assign_expression>
 
 <function_definition> ::= FUNCTION IDENTIFIER LPAREN <parameters> RPAREN <block>
                         | FUNCTION IDENTIFIER LPAREN RPAREN <block>
 
-<parameters> ::= IDENTIFIER | <parameters> COMMA IDENTIFIER
+<parameters> ::= IDENTIFIER 
+               | <parameters> COMMA IDENTIFIER
 
 <block> ::= LBRACE <statement_list> RBRACE
 
-<expression> ::= <logical_expression> | <array_expression>
+<expression> ::= <logical_expression> 
+               | <array_expression>
 
 <array_expression> ::= LBRACKET <array_elements> RBRACKET
 
@@ -115,7 +122,8 @@ The parser generator used for this language is jison, which is also used for the
 <function_call> ::= IDENTIFIER LPAREN <arguments> RPAREN 
                   | IDENTIFIER LPAREN RPAREN
 
-<arguments> ::= <expression> | <arguments> COMMA <expression>
+<arguments> ::= <expression> 
+              | <arguments> COMMA <expression>
 
 <array_access> ::= IDENTIFIER LBRACKET <expression> RBRACKET
                  | <array_access> LBRACKET <expression> RBRACKET
