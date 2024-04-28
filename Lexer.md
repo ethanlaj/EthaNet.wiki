@@ -36,7 +36,7 @@ The lexer used for this language is jison, which is also used for the parser. Th
 - MULT - `*`
 - MULTASSIGN - `*=`
 - DIV - `/`
-- DIVASSIGN - `/='
+- DIVASSIGN - `/=`
 - MOD - `%`
 - MODASSIGN - `%=`
 - INCREMENT - `++`
@@ -45,7 +45,7 @@ The lexer used for this language is jison, which is also used for the parser. Th
 ### Comparison Operators
 - EQUAL - `==`
 - NOTEQUAL - `!=`
-- APPROXEQUAL - '~='
+- APPROXEQUAL - `~=`
 - LESSTHAN - `<`
 - LESSTHANEQUAL - `<=`
 - GREATERTHAN - `>`
