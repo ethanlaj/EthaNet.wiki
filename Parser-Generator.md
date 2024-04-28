@@ -1,10 +1,7 @@
 The parser generator used for this language is jison, which is also used for the lexer. The parser will take in the tokens and convert it into an abstract syntax tree to be used by the interpreter. See the grammar below.
 
 ```
-program
-    : statement_list
-    | statement_list EOF
-    ;
+<program> ::= <statement_list> | <statement_list> EOF
 
 statement_list
     : statement
