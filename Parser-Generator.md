@@ -97,6 +97,8 @@ The parser generator used for this language is jison, which is also used for the
            | STRING_LITERAL
            | TRUE
            | FALSE
+           | NULL
+           | UNDEFINED
            | NOT <factor>
            | SUBTRACT <factor>
            | <function_call>
